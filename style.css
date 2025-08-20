@@ -1,0 +1,129 @@
+body{
+    margin: 0;
+}
+
+header{
+    background-color: blue;
+    height: 50px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 40px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 10px;
+}
+
+nav a{
+    font-size: 24px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: black;
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.divPai{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+.divFilho1{
+    background-color: red;
+    height: 300px;
+    width: 33.33%;
+    background-image: url(https://blog.soaresdev.com/static/926ea487dfd0dc0bc35bef57c3e7b6a8/7422e/html5.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.divFilho2{
+    background-color: green;
+    height: 300px;
+    width: 33.33%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaBxtYTzmZP3BnUFCsuo6PKubNM6srLqNqmg&s);
+    background-size: cover;
+    background-position: center;
+}
+
+.divFilho3{
+    background-color: blue;
+    height: 300px;
+    width: 33.33%;
+    background-image: url(https://arquivo.devmedia.com.br/noticias/artigos/artigo_javascript-reduce-reduzindo-uma-colecao-em-um-unico-objeto_37981.jpg);
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.divFilho4{
+    height: 300px;
+    width: 33.33%;
+    background-image: url(https://static.vecteezy.com/ti/vetor-gratis/p1/20190708-playstation-ps5-ps4-logotipo-livre-gratis-vetor.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.divFilho5{
+    height: 300px;
+    width: 33.33%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXIhXAdnb_lVqSLa8MslUIt5W6nR8qwlPSiw&s);
+    background-size: cover;
+    background-position: center;
+}
+
+.divFilho6{
+    height: 300px;
+    width: 33.33%;
+    background-image: url(https://static.hitek.fr/img/actualite/ill_m/954303213/h2x1nintendologoredimage1280w.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.divFilho7{
+    background-color: #CCC;
+    height: 300px;
+    width: 33.33%;
+    background-image: url(https://www.mundoconectado.com.br/wp-content/uploads/2022/07/whatsapp_4-chamada_3.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.divFilho8{
+    background-color: #CCC;
+    height: 300px;
+    width: 33.33%;
+    background-image: url(https://static.poder360.com.br/2021/12/instagram-logo.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.divFilho9{
+    background-color: #CCC;
+    height: 300px;
+    width: 33%;
+    background-image: url(https://store-images.s-microsoft.com/image/apps.35093.9007199266245907.bb486e48-50ee-459a-a4ab-079602cdeaa1.8a3caf66-7e40-4d13-bdb2-1cb91e4a08a1?h=1280);
+    background-size: cover;
+    background-position: center;
+}
+
+.footer-bar{
+    background-color: blue;
+    width: 100%;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    padding: 10px;
+}
